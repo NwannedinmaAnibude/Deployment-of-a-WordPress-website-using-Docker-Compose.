@@ -1,4 +1,4 @@
-# 🚀 Cloudboosta WordPress Deployment
+# WordPress Deployment
 
 ## Project Overview
 This repository contains the containerized deployment of the **Cloudboosta** business-critical website. As the DevOps Engineer for this project, I have orchestrated a seamless, scalable, and reproducible environment using **Docker Compose**.
